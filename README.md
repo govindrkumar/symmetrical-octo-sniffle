@@ -1,6 +1,8 @@
 # RPS Runway
 RPS Runway is a CLI-based rock paper scissors game devloped in C++ by Govind Kumar Singh.
 
+<img width="744" height="652" alt="quickshot_261128_233547" src="https://github.com/user-attachments/assets/3ab8bc80-5883-4826-ac78-fdca1b28c49b" />
+
 ## Tech Stack Used
 1. g++ compiler *(version - 15.2.0)*
 2. x86_64-w64-mingw32-g++ *(version - GCC 13-win32)*
