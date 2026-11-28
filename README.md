@@ -32,5 +32,4 @@ chmod +x rps
 Check `LICENSE`. 
 
 ## End :
-*Thanks for reading!*
-*Bye Bye! Love you 😘*
+Feel free to frok, share and contribute.
